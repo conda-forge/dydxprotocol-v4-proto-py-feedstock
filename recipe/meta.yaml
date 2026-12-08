@@ -1,5 +1,5 @@
 {% set name = "dydxprotocol-v4-proto-py" %}
-{% set version = "9.9.1" %}
+{% set version = "9.10.0" %}
 
 package:
   name: dydxprotocol-v4-proto-split
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/dydxprotocol/v4-chain/archive/refs/tags/protocol/v{{ version }}.tar.gz
-  sha256: 2b406a464e563b8fcea26395acc2e25eb80d197734867e22ee17b3540a78655d
+  sha256: d17ea3f1da1f732680254340b1c886b3feba23d80607daf0ac29a300a4a6cf25
   patches:
     - patches/0001-use-local-protobuf-makefile.patch
 
